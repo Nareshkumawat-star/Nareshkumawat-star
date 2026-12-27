@@ -1,9 +1,12 @@
 # 💫 About Me:
+
+[🌐 Portfolio](https://naresh-kumawat.runs-on.dev/)
+
  *🔭 I’m currently working on full-stack web development projects, DSA practice, and open-source contributions<br>* 👯 I’m looking to collaborate on MERN stack projects, AI tools, and innovative web applications<br>* 🤝 I’m looking for help with scaling projects, system design, and advanced DSA problem-solving<br>* 🌱 I’m currently learning Next.js, TypeScript, cloud deployment, and Data Structures & Algorithms<br>* 💬 Ask me about JavaScript, React, Node.js, DSA, and open source<br>* ⚡ Fun fact: I enjoy solving coding problems, turning ideas into real projects, and participating in coding events like Hacktoberfest<br>
 
 <br>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oye_nik11) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nareshkumawat06/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nareshkmt112006@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oye_nik11) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nareshkumawat06/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nareshkmt112006@gmail.com) 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Nareshkumawat-star&theme=0)](https://git-wrapped.com/profiles/Nareshkumawat-star)
 
 <br>
